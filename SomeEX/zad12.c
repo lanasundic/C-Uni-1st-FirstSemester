@@ -1,0 +1,1 @@
+//naci maksimalnpo rastojanje izmedju dvije uzastopne cifre.
